@@ -1,0 +1,8 @@
+SUBMIT-READY
+Bounty: u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374
+Repo: https://github.com/nhutcuong100-bot/madam-moiselle-recipe
+Entrypoint: main.py (writes chosen 277-char recipe to /output/entry.txt)
+Local verify: 277 bytes / 277 chars, UTF-8, non-whitespace — gate pass
+Beacon root: makefun init anchor 7ef75e9bf33d17401b56332cf0529a73fd82c0ca (drand round 34657794)
+Duplicate check: 0 submissions in field at build time — no collision
+Status: built, verified, committed — NOT bundled / checked / submitted (parent handles submit)
